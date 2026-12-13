@@ -1,6 +1,6 @@
 # <a href="https://www.linkedin.com/in/jamal-mays/">Jamal Mays</a>' IT and Cloud Project Portfolio 🔐
 
-I build and troubleshoot infrastructure in Azure, backed by a background in IT and four years of identity and access management. Every project here is hands-on: I deploy it, troubleshoot what breaks, and document the fix, from networking and DNS to Linux servers and Active Directory. Security isn't a separate track for me; it's part of how I build.
+Before moving into cloud, I spent nearly four years in identity and access management in healthcare, and I now support county IT systems day to day. The projects below are labs I built in Azure, from Linux web servers and Active Directory to networking, DNS and threat hunting with Sentinel and Defender. Each one documents what I set up, what broke, and how I fixed it.
 
 ## 🤖 Cloud Engineer / DevOps 
 
